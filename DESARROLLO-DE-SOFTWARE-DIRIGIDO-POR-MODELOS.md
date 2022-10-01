@@ -19,8 +19,6 @@ El proceso de desarrollo de software, como se utiliza hoy en día, es conducido 
 
 ![image](https://user-images.githubusercontent.com/112999994/193423463-3bdef3cd-852e-407f-81cc-90864b79b886.png)
 
-## Los problemas del desarrollo basado en modelos
-### * El problema de la produc
 
 
 
