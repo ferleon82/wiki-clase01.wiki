@@ -41,7 +41,10 @@ El desarrollo de software dirigido por modelos permite mejorar las prácticas co
 
 **8. Captura de la experiencia:** las organizaciones y los proyectos frecuentemente dependen de expertos clave quienes toman las decisiones res- pecto al sistema. Al capturar su experiencia en los modelos y en las transformaciones, otros miembros del equipo pueden aprovecharla sin requerir su presencia.
 
-**9. 
+**9. Los modelos son productos de larga duración:** en MDD los modelos son productos importantes que capturan lo que el sistema informático de la organización hace. 
+
+**10. Posibilidad de demorar las decisiones tecnológicas:** cuando aplicamos MDD, las primeras etapas del desarrollo se focalizan en las actividades de modelado. Esto significa que es posible demorar la elección de una plataforma tecnológica específica o una versión de producto hasta más adelante cuando se disponga de información que permita realizar una elección más adecuada.
+
 
 
 
