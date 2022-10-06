@@ -5,7 +5,7 @@ Los puntos claves de la iniciativa MDD fueron identificados de la siguiente form
 2. El aumento de confianza en la **automatización** asistida por computadora para soportar el análisis, el diseño y la ejecución.
 3. El uso de **estándares** industriales como medio para facilitar las comunicaciones, la interacción entre diferentes aplicaciones y productos, y la especialización tecnológica.
 
-![image](https://user-images.githubusercontent.com/112999994/193423614-25ee685a-6afe-4c6e-8f93-2f67f3cf33d4.png)
+![alt text](https://raw.githubusercontent.com/ferleon82/wiki-clase01/main/MDD.png)
 
 
 ## El ciclo de vida basado en modelos
@@ -17,7 +17,7 @@ El proceso de desarrollo de software, como se utiliza hoy en día, es conducido 
 * Testeo
 * Emplezamiento
 
-![image](https://user-images.githubusercontent.com/112999994/193423463-3bdef3cd-852e-407f-81cc-90864b79b886.png)
+![alt text](https://raw.githubusercontent.com/ferleon82/wiki-clase01/main/ciclo%20de%20vida.png)
 
 ## Orígenes de MDD
 El MDD se define como un paradigma para el desarrollo de software, sus principios fundamentales no constituyen realmente nuevas ideas sino que son re formulaciones y asociaciones de ideas anteriores. MDD es la evolución natural de la ingeniería de software basada en modelos enriquecida mediante el agregado de transformaciones automáticas entre modelos.
